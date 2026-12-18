@@ -28,7 +28,7 @@
   <img src="https://skillicons.dev/icons?i=cpp,c,py,js,html,css,react,nextjs,tailwind,nodejs,express,mongodb,git,github,docker,linux,postman,vscode&perline=9" alt="Tech stack icons">
 </p>
 
-**Also:** SQL • Mongoose • REST APIs • JWT • Swagger • Postman • Middleware • Authentication • Authorization 
+**Also:** Elasticsearch • SQL • Mongoose • REST APIs • JWT • bcrypt • Swagger • Postman • Middleware • Authentication • Authorization
 
 ## 📊 GitHub Stats
 
@@ -48,4 +48,4 @@
 - 🧩 Solved **500+** problems on CodeChef, LeetCode and GeeksforGeeks
 - ⭐ CodeChef Diamond and Silver badges
 
-<p align="center"><i>Building web apps and IoT systems, one project at a time.</i></p>
+<p align="center"><i>Started with circuits, stayed for the code, now learning to build scalable, distributed systems.</i></p>
