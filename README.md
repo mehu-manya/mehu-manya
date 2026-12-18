@@ -18,7 +18,6 @@
 - 🎓 B.Tech ECE @ Cambridge Institute of Technology, Bengaluru (CGPA: 9.09)
 - 💼 IoT Trainee @ Samsung Innovation Campus
 - ⚙️ I build full-stack web apps and REST APIs with Node.js, Express and MongoDB
-- 🤖 Built a real-time voice AI agent for mock interview practice
 - 🧠 Strong CS fundamentals: DSA, OOP, DBMS, OS, Computer Networks
 - 🤝 Open to collaborating on open-source and software projects
 - 📫 Reach me at **mehumanya98@gmail.com**
@@ -46,8 +45,6 @@
 
 - 🥇 Winner, **Hacktronics** (ECE, CMRIT 2026)
 - 🥇 Winner, **Yantraverse IoT Hackathon** (CIT 2026)
-- 🥈 Runner-Up, **IoT Nexus Hackathon** (Luminus 2026, RNSIT)
-- 🥈 Runner-Up, **IEEE Hardware Hackathon 2026** (CIT)
 - 🧩 Solved **500+** problems on CodeChef, LeetCode and GeeksforGeeks
 - ⭐ CodeChef Diamond and Silver badges
 
