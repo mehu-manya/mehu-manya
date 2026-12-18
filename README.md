@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I’m<br>Mehu Manya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=4C82F7&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;IoT+Enthusiast;Competitive+Programmer" alt="Full-Stack Developer | IoT Enthusiast | Competitive Programmer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=4C82F7&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Competitive+Programmer" alt="Full-Stack Developer | Competitive Programmer">
 </p>
 
 <p align="center">
@@ -11,10 +11,6 @@
   <a href="https://leetcode.com/mehu_manya"><img src="https://img.shields.io/badge/LEETCODE-E07B39?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
   <a href="https://www.codechef.com/users/mehumanya"><img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
   <a href="https://twitter.com/mehumanya"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mehu-manya&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
 </p>
 
 ## 🚀 About Me
@@ -33,17 +29,7 @@
   <img src="https://skillicons.dev/icons?i=cpp,c,py,js,html,css,react,nextjs,tailwind,nodejs,express,mongodb,git,github,docker,linux,postman,vscode&perline=9" alt="Tech stack icons">
 </p>
 
-**Also:** SQL • Mongoose • REST APIs • JWT • Swagger • Node-RED • MQTT • Blynk
-
-## 📌 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **Digital Wallet Backend** | Wallet top-ups, bill payments and phone-number transfers, each gated by a bcrypt-hashed MPIN | Node.js, Express, MongoDB, JWT, Swagger |
-| **AI Mock Interview Agent** | Real-time voice agent for interactive mock interviews | Next.js, React, Tailwind CSS |
-| **Simon Game** | Memory game with dynamic patterns and score tracking | HTML, CSS, JavaScript |
-
-*(Link each project name to its repo once the READMEs are ready.)*
+**Also:** SQL • Mongoose • REST APIs • JWT • Swagger • Postman • Middleware • Authentication • Authorization 
 
 ## 📊 GitHub Stats
 
