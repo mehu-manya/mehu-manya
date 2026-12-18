@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I’m<br>Mehu Manya</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=4C82F7&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Competitive+Programmer" alt="Full-Stack Developer | Competitive Programmer">
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=4C82F7&center=true&vCenter=true&width=560&lines=Software+Developer;Full-Stack+Developer;C%2B%2B+%26+DSA+Enthusiast;Problem+Solver" alt="Software Developer | Full-Stack Developer | C++ & DSA Enthusiast | Problem Solver">
+</p
 
 <p align="center">
   <a href="mailto:mehumanya98@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
