@@ -28,7 +28,7 @@
   <img src="https://skillicons.dev/icons?i=cpp,c,py,js,html,css,react,nextjs,tailwind,nodejs,express,mongodb,git,github,docker,linux,postman,vscode&perline=9" alt="Tech stack icons">
 </p>
 
-**Also:** Elasticsearch • SQL • Mongoose • REST APIs • JWT • bcrypt • Swagger • Postman • Middleware • Authentication • Authorization
+**Also:** Elasticsearch • SQL • Mongoose • REST APIs • JWT • bcrypt • Swagger • Middleware • Authentication • Authorization
 
 ## 📊 GitHub Stats
 
