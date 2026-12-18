@@ -16,10 +16,10 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech ECE @ Cambridge Institute of Technology, Bengaluru (CGPA: 9.09)
-- 💼 IoT Trainee @ Samsung Innovation Campus
-- ⚙️ I build full-stack web apps and REST APIs with Node.js, Express and MongoDB
+- 💻 Aspiring Software Developer passionate about building practical software solutions
+- ⚙️ Passionate about developing full-stack applications and building efficient backend systems
 - 🧠 Strong CS fundamentals: DSA, OOP, DBMS, OS, Computer Networks
-- 🤝 Open to collaborating on open-source and software projects
+- 🤝 Open to software development opportunities and open-source collaboration
 - 📫 Reach me at **mehumanya98@gmail.com**
 
 ## 💻 Tech Stack
